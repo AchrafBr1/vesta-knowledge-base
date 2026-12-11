@@ -10,6 +10,10 @@ KPT-35N-Combo-BYD is a hardwired and wireless keypad with an NFC reader designed
 
 The wired/wireless keypad can either be mounted on a flat surface or a wall with screws. It also has a tamper protection switch which will be activated upon any unauthorized attempt to open the back cover.
 
+{% include "manuals/.gitbook/includes/quick-user-guide-multi-area.md" %}
+
+
+
 ## **Parts Identification**
 
 ![](<manuals/.gitbook/assets/1 (42).png>)
