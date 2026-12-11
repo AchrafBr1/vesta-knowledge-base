@@ -365,7 +365,7 @@
 * [Devices OTA updates - SmartHomeSec](../tips-and-help/devices-ota-updates-smarthomesec.md)
 * [Quick Guide - Correct connection of OPTEX barriers with a wireless transmitter](../tips-and-help/quick-guide-correct-connection-of-optex-barriers-with-a-wireless-transmitter.md)
 
-## Installer guides
+## <i class="fa-compass-drafting">:compass-drafting:</i> Installer guides
 
 * [PANEL INSTALLER MANUAL](../installer-guides/panel-installer-manual.md)
 * [SmartHomeSec Installer Manual](../installer-guides/smarthomesec-installer-manual.md)
@@ -375,7 +375,7 @@
 * [SmartHomeSec WIZARD](../smarthomesec-wizard.md)
 * [VESTA home solar cameras](../vesta-home-solar-cameras.md)
 
-## Vesta Home IP Cameras
+## <i class="fa-house-window">:house-window:</i> Vesta Home IP Cameras
 
 * [IPC-C32-IN-WF](../vesta-home-ip-cameras/ipc-c32-in-wf.md)
 * [IPC-A1-PTZ-WF](../vesta-home-ip-cameras/ipc-a1-ptz-wf.md)
@@ -389,12 +389,12 @@
 * [Use Bluetooth to send Wi-Fi credentials.](../vesta-home-ip-cameras/wizard2-setup-vesta-home-ip-cam.md)
 * [Connect your Camera](../vesta-home-ip-cameras/wizard3-setup-vesta-home-ip-cam.md)
 
-## Vesta Advanced Video
+## <i class="fa-rectangle-pro">:rectangle-pro:</i> Vesta Advanced Video
 
 * [VESTA ADVANCED IP CAMERA SERIES with VESTA Intrusion (SmartHomeSec)](../vesta-advanced-video/vesta-advanced-ip-camera-series-with-vesta-intrusion-smarthomesec.md)
 * [VESTA ADVANCED IP CAMERA SERIES Stand Alone (VESTA Advanced)](../vesta-advanced-video/vesta-advanced-ip-camera-series-stand-alone-vesta-advanced.md)
 
-## VESTA ADVANCED IP CAMERAS
+## <i class="fa-rectangle-pro">:rectangle-pro:</i> VESTA ADVANCED IP CAMERAS
 
 * [IPC-B12-E](../vesta-advanced-ip-cameras/ipc-b12-e.md)
 * [IPC-T12-E](../vesta-advanced-ip-cameras/ipc-t12-e.md)
@@ -447,7 +447,7 @@
 
 * [IPC-T24-L](../ipc-t24-l.md)
 
-## NVR VESTA ADVANCED
+## <i class="fa-floppy-disk">:floppy-disk:</i> NVR VESTA ADVANCED
 
 * [NVR2106M](../nvr-vesta-advanced/nvr2106m.md)
 * [NVR2106M-4P](../nvr-vesta-advanced/nvr2106m-4p.md)
@@ -468,7 +468,7 @@
 * [NVR7232-16P-IO-PRO](../nvr-vesta-advanced/nvr7232-16p-io-pro.md)
 * [NVR7464-IO-ULTRA](../nvr-vesta-advanced/nvr7464-io-ultra.md)
 
-## ADVANCED SWITCHES
+## <i class="fa-ethernet">:ethernet:</i> ADVANCED SWITCHES
 
 ***
 
@@ -477,17 +477,17 @@
 * [SW016](../sw016.md)
 * [SW024](../sw024.md)
 
-## ADV FIRMWARE UPDATES
+## <i class="fa-arrows-rotate">:arrows-rotate:</i> ADV FIRMWARE UPDATES
 
 * [Firmware Updates – VESTA Advanced Video](../adv-firmware-updates/firmware-updates-vesta-advanced-video.md)
 
-## Softwares and Tools
+## <i class="fa-down-to-bracket">:down-to-bracket:</i> Softwares and Tools
 
 * [VESTA Tool](../softwares-and-tools/vesta-tool.md)
 * [VESTA VSS](../softwares-and-tools/vesta-vss.md)
 * [Finder - Vesta Intrusion Software](../softwares-and-tools/finder-vesta-intrusion-software.md)
 
-## CAMERAS ACCESSORIES
+## <i class="fa-square-xmark">:square-xmark:</i> CAMERAS ACCESSORIES
 
 * [PF180-V2](../cameras-accessories/pf180-v2.md)
 * [PF180-B-V2](../cameras-accessories/pf180-b-v2.md)
@@ -523,3 +523,8 @@
 * [Vesta Advanced IPCs](../vesta-advanced-ipcs.md)
 * [Vesta Advanced App.](../vesta-advanced-app..md)
 * [Vesta Monitors](../vesta-monitors.md)
+* [Pantalla LCD](pantalla-lcd.md)
+* [Arm and disarm several areas at once](arm-and-disarm-several-areas-at-once.md)
+* [Teclado KPT-35N-BUS](teclado-kpt-35n-bus.md)
+* [Tecla](tecla.md)
+* [README](readme-1.md)

@@ -10,6 +10,12 @@ KPT-35N-BUS is a hardwired keypad with an NFC key fob designed to have quick acc
 
 The wired keypad can be mounted on either a flat surface or a wall with screws, or placed on the desktop with the enclosed bracket. It also has a tamper protection switch which will be activated upon any unauthorized attempt to open the back cover.
 
+
+
+{% include "manuals/.gitbook/includes/quick-user-guide-multi-area.md" %}
+
+
+
 ## Parts Identification
 
 <figure><img src="manuals/.gitbook/assets/1.jpeg" alt=""><figcaption></figcaption></figure>
